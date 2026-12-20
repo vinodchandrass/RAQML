@@ -1,0 +1,9 @@
+# Historical dependencies inferred from imports, NOT an original environment lock.
+# Offline verification requires only Python >= 3.11. Do not install these to verify.
+numpy
+scipy
+pandas
+matplotlib
+# Versions explicitly recorded for historical hardware preparation only:
+qiskit==2.6.3
+qiskit-ibm-runtime==0.53.0

@@ -1,0 +1,37 @@
+{
+  "scenarios": 60,
+  "evaluations": 180,
+  "violations": 0,
+  "by_epsilon": {
+    "1.0": {
+      "feasible": 60,
+      "infeasible": 0,
+      "better_than_deterministic": 11,
+      "pruned": 142098
+    },
+    "0.3": {
+      "feasible": 32,
+      "infeasible": 28,
+      "better_than_deterministic": 3,
+      "pruned": 142098
+    },
+    "0.1": {
+      "feasible": 1,
+      "infeasible": 59,
+      "better_than_deterministic": 0,
+      "pruned": 142098
+    }
+  },
+  "counterexample": {
+    "epsilon": 1.0,
+    "randomized": 0.5,
+    "randomized_stop": 0.5,
+    "deterministic": 0.52,
+    "pruned": 144,
+    "trees": 2703,
+    "valid": true,
+    "full_seconds": 0.014319090999833861,
+    "reduced_seconds": 0.013751225000305567
+  },
+  "elapsed_seconds": 30.416538071000105
+}

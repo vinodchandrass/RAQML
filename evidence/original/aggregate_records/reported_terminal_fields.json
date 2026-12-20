@@ -1,0 +1,81 @@
+{
+  "record_type": "Transcribed selected terminal-output fields; not original output JSON",
+  "C6": {
+    "status": "PASS",
+    "evaluations": 1344,
+    "inequality_checks": 2688,
+    "violations": 0,
+    "source_sha256": "833ad1b12fdfc226fe04fac135fae8aef26065434afe91bc5dcd221a404326cb"
+  },
+  "C7": {
+    "status": "PASS",
+    "instances": 12,
+    "trees": 2703,
+    "evaluations": 31104,
+    "inequality_checks": 62208,
+    "violations": 0,
+    "source_sha256": "f092ad545dd13faba0f397f89e740037de58f82240c5149943684a26e02ee06c"
+  },
+  "C8": {
+    "status": "PASS",
+    "instances": 12,
+    "evaluations": 23328,
+    "checks": 69984,
+    "violations": 0,
+    "prior_radius": 0.1,
+    "trace_radius": 0.15,
+    "source_sha256": "9f9043d746a460e8a2fc6b5c74488b2f89c20eb1a843b4a1cb024eba04d5ac7d",
+    "c7_sha256": "f092ad545dd13faba0f397f89e740037de58f82240c5149943684a26e02ee06c"
+  },
+  "H1": {
+    "status": "PASS",
+    "backend": "ibm_fez",
+    "circuits": 96,
+    "shots": 98304,
+    "mean_absolute_p0_error": 0.015198420712716189,
+    "qpu_charge_time_seconds": 28,
+    "counts_file": "counts(1).json",
+    "counts_sha256": "ab24bfb99a49ca961a017f49e936de8db8ca357026941cb76b5e9881b17b6bd3"
+  },
+  "H2": {
+    "status": "PASS",
+    "backend": "ibm_fez",
+    "circuits": 96,
+    "shots": 98304,
+    "mean_absolute_p0_error": 0.014818764006332556,
+    "qpu_charge_time_seconds": 28,
+    "counts_file": "counts.json",
+    "counts_sha256": "6624c89a5a10330f469df59c82f0aa2ce75f7880defe93a0646bc2d62efc7476"
+  },
+  "M05": {
+    "status": "PASS",
+    "solver_sha256": "206033a11e89d033f44f25de3c7c85d9a9b6a3b99a2acda70dc85044729fce8c",
+    "acceptance": {
+      "stop_h0": {
+        "status": "OPTIMAL_NUMERICAL",
+        "objective": 0.5000000000000001,
+        "reference": 0.5000000000000001,
+        "gap": 1.1102230246251565e-16
+      },
+      "orthogonal_h1": {
+        "status": "OPTIMAL_NUMERICAL",
+        "objective": 0.04,
+        "reference": 0.04,
+        "gap": 0.0
+      },
+      "mixed_h2": {
+        "status": "OPTIMAL_NUMERICAL",
+        "objective": 0.3082036663980669,
+        "reference": 0.308203666398066,
+        "gap": 9.43689570931383e-16
+      },
+      "infeasible": {
+        "status": "INFEASIBLE_NUMERICAL"
+      },
+      "iteration_limit": {
+        "status": "ITERATION_LIMIT",
+        "phase": 1
+      }
+    }
+  }
+}

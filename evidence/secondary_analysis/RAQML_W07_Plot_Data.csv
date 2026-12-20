@@ -1,0 +1,49 @@
+figure,stage,method,x,value
+2,C4,classical_selective,0.002,0.0
+2,C4,classical_selective,0.02,0.0
+2,C4,classical_selective,0.1,0.0
+2,C4,adaptive_robust,0.002,0.009797991281019408
+2,C4,adaptive_robust,0.02,0.008177179745137403
+2,C4,adaptive_robust,0.1,0.005115107310529804
+2,C4,adaptive_mean,0.002,0.009329288273500602
+2,C4,adaptive_mean,0.02,0.006660701048395598
+2,C4,adaptive_mean,0.1,0.004337851671432108
+2,C4,fixed_hybrid,0.002,0.008387276995305101
+2,C4,fixed_hybrid,0.02,0.0075188464118041
+2,C4,fixed_hybrid,0.1,0.005240107310529804
+2,C5,classical_selective,0.002,0.0
+2,C5,classical_selective,0.02,0.0
+2,C5,classical_selective,0.1,0.0
+2,C5,adaptive_robust,0.002,0.014638047873933718
+2,C5,adaptive_robust,0.02,0.012373547705761018
+2,C5,adaptive_robust,0.1,0.0080216347558896
+2,C5,adaptive_mean,0.002,0.013874206959846702
+2,C5,adaptive_mean,0.02,0.010270682928779418
+2,C5,adaptive_mean,0.1,0.0067516954668079
+2,C5,fixed_hybrid,0.002,0.01275031262978571
+2,C5,fixed_hybrid,0.02,0.011663164053252212
+2,C5,fixed_hybrid,0.1,0.008211447262576194
+3a,C7/C8,Nominal adaptive,0.5,0.07561728395061729
+3a,C7/C8,Nominal adaptive,0.7,0.5335648148148148
+3a,C7/C8,Nominal adaptive,0.9,0.5779320987654321
+3a,C7/C8,Robust adaptive,0.5,0.11419753086419752
+3a,C7/C8,Robust adaptive,0.7,0.1284722222222222
+3a,C7/C8,Robust adaptive,0.9,0.14699074074074073
+3a,C7/C8,Robust fixed,0.5,0.10841049382716049
+3a,C7/C8,Robust fixed,0.7,0.14660493827160495
+3a,C7/C8,Robust fixed,0.9,0.1597222222222222
+3a,C7/C8,Coverage-margin (both),0.5,0.0
+3a,C7/C8,Coverage-margin (both),0.7,0.0
+3a,C7/C8,Coverage-margin (both),0.9,0.0
+3b,H2,robust_adaptive,0.5,0.4479166666666667
+3b,H2,robust_adaptive,0.7,0.2552083333333333
+3b,H2,robust_adaptive,0.9,0.22395833333333334
+3b,H2,robust_fixed_schedule,0.5,0.390625
+3b,H2,robust_fixed_schedule,0.7,0.11458333333333333
+3b,H2,robust_fixed_schedule,0.9,0.11979166666666667
+3b,H2,policy_specific,0.5,1.0
+3b,H2,policy_specific,0.7,1.0
+3b,H2,policy_specific,0.9,1.0
+3b,H2,robust_stop,0.5,1.0
+3b,H2,robust_stop,0.7,1.0
+3b,H2,robust_stop,0.9,1.0

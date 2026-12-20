@@ -1,0 +1,9 @@
+{
+  "rows": 202860,
+  "models": 70,
+  "metric_rows": 840,
+  "noise_checkpoint_pairs": 280,
+  "unique_calibration_cases": 3270,
+  "unique_test_cases": 3280,
+  "status": "PASS"
+}

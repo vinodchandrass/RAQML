@@ -1,0 +1,29 @@
+{
+  "audit": {
+    "rows": 202860,
+    "models": 70,
+    "metric_rows": 840,
+    "noise_checkpoint_pairs": 280,
+    "unique_calibration_cases": 3270,
+    "unique_test_cases": 3280,
+    "status": "PASS"
+  },
+  "alpha": 0.35,
+  "prices": [
+    0.002,
+    0.02,
+    0.1
+  ],
+  "groups": 25,
+  "evaluations": 3600,
+  "decision_rows": 196800,
+  "input_sha256": {
+    "noisy": "8ba7f6a62f5912e5d19939da71fe436065e78984ba87c2471b301881ae90afa5",
+    "noise_metrics": "8f1ae55f89c7fb3f1490bd91661ef46ba55931aad4adbbffd16674a38ecee074",
+    "calibration": "39fde102198bf2b3586712ed80085a006897a09649ffcb3e83309e0ce42f04d0",
+    "test": "adbe849adee486fb10eea68d6532f6967a6785221a8dd84079e71fcb42c2c95b"
+  },
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "seconds": 8.398318526000025
+}

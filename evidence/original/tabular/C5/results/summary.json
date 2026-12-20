@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "groups": 25,
+  "shift_scenarios": 9,
+  "noise_scenarios": 4,
+  "prices": 3,
+  "methods": 12,
+  "evaluations": 32400,
+  "nominal_metrics_reconciled": 3600,
+  "prior_decisions_reconciled": 196800,
+  "distinct_group_test_cases": 3280,
+  "weight_rows": 29520,
+  "min_effective_sample_fraction": 0.8183134639994611,
+  "max_empirical_tv": 0.2090731095839504,
+  "source_hashes": {
+    "noisy": "8ba7f6a62f5912e5d19939da71fe436065e78984ba87c2471b301881ae90afa5",
+    "noise_metrics": "8f1ae55f89c7fb3f1490bd91661ef46ba55931aad4adbbffd16674a38ecee074",
+    "calibration": "39fde102198bf2b3586712ed80085a006897a09649ffcb3e83309e0ce42f04d0",
+    "test": "adbe849adee486fb10eea68d6532f6967a6785221a8dd84079e71fcb42c2c95b",
+    "summary.json": "82c90b46200114c0a54e532278d8d723cd41c751233d0d52bf63f7be6cdf6d98",
+    "selected_policies.csv": "ede55d9d508fa4394a91e5e3bcba0aa75fdf044ac611cca1705cb4037308fae2",
+    "calibration_split.csv": "5261bbaa379ce65669a479fa92f1a185551922d63907dd5ebdf59a19a26f36d4",
+    "metrics.csv": "4051371ed4f1f27f823888277b46075dca7de70ae7509b86b9a7bf31dd9984f8",
+    "decisions.csv.gz": "0e72cdbcaa412b883dfc69f43bb1234c19266aac2906a9d5d137a7107b8a803a"
+  },
+  "seconds": 5.581622667999909,
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

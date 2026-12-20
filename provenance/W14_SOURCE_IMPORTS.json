@@ -1,0 +1,158 @@
+{
+  "secondary_analysis/make_w07_figures.py": [
+    "json",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "W12_hardware_evidence/raqml_w12_joint_certificates.py": [
+    "argparse",
+    "hashlib",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scipy"
+  ],
+  "W12_hardware_evidence/sources/raqml_hardware_replay(1).py": [
+    "csv",
+    "hashlib",
+    "json",
+    "numpy",
+    "pathlib",
+    "raqml_c7",
+    "raqml_c8"
+  ],
+  "W12_hardware_evidence/sources/raqml_finite_shot.py": [
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "raqml_c7",
+    "scipy"
+  ],
+  "original/native_sources/raqml_c8.py": [
+    "argparse",
+    "csv",
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pathlib",
+    "raqml_c7",
+    "scipy"
+  ],
+  "original/native_sources/raqml_c7.py": [
+    "argparse",
+    "csv",
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pathlib",
+    "scipy"
+  ],
+  "original/native_sources/raqml_m05_acceptance.py": [
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pathlib",
+    "raqml_m05",
+    "scipy"
+  ],
+  "original/native_sources/raq_e01(1).py": [
+    "csv",
+    "functools",
+    "json",
+    "numpy",
+    "pathlib",
+    "time"
+  ],
+  "original/native_sources/raq_e03_certificate(1).py": [
+    "csv",
+    "json",
+    "numpy",
+    "pathlib",
+    "raq_e01",
+    "raq_e01_randomized",
+    "scipy",
+    "time"
+  ],
+  "original/native_sources/raq_e01_randomized(1).py": [
+    "csv",
+    "json",
+    "numpy",
+    "pathlib",
+    "raq_e01",
+    "raq_e01_robust",
+    "scipy",
+    "time"
+  ],
+  "original/native_sources/raqml_m05(1).py": [
+    "json",
+    "numpy",
+    "scipy"
+  ],
+  "original/native_sources/raqml_quantum_native(1).py": [
+    "argparse",
+    "csv",
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pathlib",
+    "scipy"
+  ],
+  "original/native_sources/raq_e03_adaptive(1).py": [
+    "csv",
+    "json",
+    "numpy",
+    "pathlib",
+    "raq_e01",
+    "raq_e01_robust",
+    "raq_e03_certificate",
+    "scipy",
+    "time"
+  ],
+  "original/native_sources/raq_e01_robust(1).py": [
+    "csv",
+    "json",
+    "numpy",
+    "pathlib",
+    "raq_e01",
+    "time"
+  ],
+  "original/hardware_preparation/raqml_rq05_h2(1).py": [
+    "argparse",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "qiskit",
+    "qiskit_ibm_runtime"
+  ],
+  "original/hardware_preparation/raqml_rq05_prepare(1).py": [
+    "argparse",
+    "hashlib",
+    "itertools",
+    "json",
+    "numpy",
+    "pathlib",
+    "qiskit",
+    "qiskit_ibm_runtime",
+    "raqml_c7"
+  ],
+  "original/hardware_preparation/raqml_rq05_h1(1).py": [
+    "argparse",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "qiskit",
+    "qiskit_ibm_runtime"
+  ]
+}

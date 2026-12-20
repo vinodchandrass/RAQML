@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "settings": 96,
+  "shots_H2": 98304,
+  "frozen_mixtures": 180,
+  "rows": 2880,
+  "self_tests": 3,
+  "max_reconciliation_differences": {
+    "coverage": 4.440892098500626e-16,
+    "coverage_lower": 3.3306690738754696e-16,
+    "coverage_upper": 4.440892098500626e-16,
+    "objective": 2.220446049250313e-16,
+    "cost": 1.1102230246251565e-16
+  },
+  "coverage_status_agreement": true,
+  "alpha": 0.35,
+  "family_error": 0.05,
+  "risk_threshold": 0.5,
+  "numerical_tolerance": 1e-09,
+  "hashes": {
+    "counts.json": "6624c89a5a10330f469df59c82f0aa2ce75f7880defe93a0646bc2d62efc7476",
+    "counts(1).json": "ab24bfb99a49ca961a017f49e936de8db8ca357026941cb76b5e9881b17b6bd3",
+    "policies.json": "c8771b27831b1fe6b6278c61f52a5678e3f8e532a0ffd8749e41c711cce3a842",
+    "manifest(1).json": "855ce390b90de70cf590cd476d02ae9b53ad196354a50525f2e2946132ae9cba",
+    "raqml_finite_shot.csv": "0b6227e1dcc3c1ca31be6dfea3fa5b64ea201c7f19d5399397cf79cbc98c6d06",
+    "raqml_hardware_replay.csv": "b4f293479b7e10529fb13e12d927e2c2fa487a30ef1ebb3b3a7d5c311b53637b"
+  },
+  "counts": {
+    "coverage_certified": 2026,
+    "coverage_violated": 0,
+    "risk_half_certified": 2793,
+    "risk_strictly_below_half": 2217,
+    "joint_risk_coverage": 1989,
+    "joint_strict_risk_coverage": 1413,
+    "objective_improved": 1977,
+    "objective_worse": 0,
+    "joint_coverage_utility": 1291,
+    "joint_all_strict": 1291
+  },
+  "coverage_inconclusive": 854,
+  "coverage_point_shortfall": 83,
+  "ratio_upper_undefined_when_coverage_lower_zero": 0,
+  "no_new_hardware_or_model_fitting": true
+}

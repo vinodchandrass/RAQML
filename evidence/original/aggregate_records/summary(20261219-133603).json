@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "mode": "PREPARE_ONLY",
+  "backend": "ibm_fez",
+  "instances": [
+    0,
+    3,
+    6,
+    9
+  ],
+  "circuits": 96,
+  "policies": 180,
+  "shots_per_batch": 98304,
+  "planned_batches": 2,
+  "submitted_jobs": 0,
+  "qiskit": "2.6.3",
+  "runtime": "0.53.0",
+  "input_hashes": {
+    "quantum_native_c7\\summary.json": "feb38b93e7ed9ac1c9b96746d3997cd389396981cdb31677f9ea19b87043c04e",
+    "quantum_native_c8\\summary.json": "8d7c425e23fea95d44df55a027551bb1285d73b708f2ae197bb276fd7a5f15cb",
+    "quantum_native_c7\\frozen_policies.json": "16bf9335c14460c493fe6135815a4c654a67ab51f376271edc79e1b29a21074e",
+    "quantum_native_c8\\frozen_policies.json": "dcea6c1ddbc141e8ee95531599d7a5e7ca71ac1fdf0e039edccfe67d1b5ab6b8"
+  },
+  "output_hashes": {
+    "circuits.qpy": "c0e7746888a3ba2cc0d2061923b28f9e2fd6088792ac544ae0fa885148f2a1a2",
+    "manifest.json": "855ce390b90de70cf590cd476d02ae9b53ad196354a50525f2e2946132ae9cba",
+    "policies.json": "c8771b27831b1fe6b6278c61f52a5678e3f8e532a0ffd8749e41c711cce3a842"
+  },
+  "max_depth": 12
+}

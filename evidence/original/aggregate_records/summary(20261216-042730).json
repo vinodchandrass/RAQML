@@ -1,0 +1,21 @@
+{
+  "evaluations": 180,
+  "feasible": 93,
+  "violations": 0,
+  "certified": 27,
+  "transport_stronger": 13,
+  "mean_gap_model": 0.06455660993192892,
+  "mean_gap_combined": 0.061867007148809224,
+  "certificate_seconds": 0.5073133420028171,
+  "reference_lp_seconds": 2.7416725459997906,
+  "model_revelation": {
+    "model": 0.1,
+    "transport": 0.1,
+    "stop": 0.5
+  },
+  "no_information": {
+    "model": 0.5,
+    "transport": 0.49999999999999994,
+    "stop": 0.5
+  }
+}

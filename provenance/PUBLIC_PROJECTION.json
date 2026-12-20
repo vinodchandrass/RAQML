@@ -1,0 +1,556 @@
+{
+  "source_archive": "RAQML_W14_Reproducibility_Artifacts.zip",
+  "source_archive_sha256": "3eb559e7c47d5a37d454b8f6210248f9700feb674a4054baf4ef3cf1feb9a7d5",
+  "records": [
+    {
+      "path": "evidence/original/native_sources/raq_e01(1).py",
+      "source": "original/native_sources/raq_e01(1).py",
+      "sha256": "a0f0e3f5f110a9e521810eeb15efc9de397ed496ff426b489c1cf1c8ad5b6ed0",
+      "original_sha256": "a0f0e3f5f110a9e521810eeb15efc9de397ed496ff426b489c1cf1c8ad5b6ed0",
+      "bytes": 3513,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raq_e01_randomized(1).py",
+      "source": "original/native_sources/raq_e01_randomized(1).py",
+      "sha256": "44d3eaabadc8a24437b80b8e9375b992a8e724b69f200678c5bbf6e3505bf665",
+      "original_sha256": "44d3eaabadc8a24437b80b8e9375b992a8e724b69f200678c5bbf6e3505bf665",
+      "bytes": 3700,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raq_e01_robust(1).py",
+      "source": "original/native_sources/raq_e01_robust(1).py",
+      "sha256": "77b2ca9637cda47ba9394125597331d11bb1a35ac5142ad93460ff3a02d4d4f5",
+      "original_sha256": "77b2ca9637cda47ba9394125597331d11bb1a35ac5142ad93460ff3a02d4d4f5",
+      "bytes": 4176,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raq_e03_adaptive(1).py",
+      "source": "original/native_sources/raq_e03_adaptive(1).py",
+      "sha256": "ec69f2aea8f32344eb72805d047892e3c0d0302025e110dd2bbadd86097e2a5f",
+      "original_sha256": "ec69f2aea8f32344eb72805d047892e3c0d0302025e110dd2bbadd86097e2a5f",
+      "bytes": 4952,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raq_e03_certificate(1).py",
+      "source": "original/native_sources/raq_e03_certificate(1).py",
+      "sha256": "e26106b007f7d60a969e93390b1f2075ec3a660e067c51f57184b915125d6fa8",
+      "original_sha256": "e26106b007f7d60a969e93390b1f2075ec3a660e067c51f57184b915125d6fa8",
+      "bytes": 4872,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raqml_c7.py",
+      "source": "original/native_sources/raqml_c7.py",
+      "sha256": "f092ad545dd13faba0f397f89e740037de58f82240c5149943684a26e02ee06c",
+      "original_sha256": "f092ad545dd13faba0f397f89e740037de58f82240c5149943684a26e02ee06c",
+      "bytes": 6898,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raqml_c8.py",
+      "source": "original/native_sources/raqml_c8.py",
+      "sha256": "9f9043d746a460e8a2fc6b5c74488b2f89c20eb1a843b4a1cb024eba04d5ac7d",
+      "original_sha256": "9f9043d746a460e8a2fc6b5c74488b2f89c20eb1a843b4a1cb024eba04d5ac7d",
+      "bytes": 5771,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raqml_m05(1).py",
+      "source": "original/native_sources/raqml_m05(1).py",
+      "sha256": "206033a11e89d033f44f25de3c7c85d9a9b6a3b99a2acda70dc85044729fce8c",
+      "original_sha256": "206033a11e89d033f44f25de3c7c85d9a9b6a3b99a2acda70dc85044729fce8c",
+      "bytes": 6601,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raqml_m05_acceptance.py",
+      "source": "original/native_sources/raqml_m05_acceptance.py",
+      "sha256": "5a93ca8e5594b64a07347a14b58bb37993f641b93377c07fa640ded0070804b2",
+      "original_sha256": "5a93ca8e5594b64a07347a14b58bb37993f641b93377c07fa640ded0070804b2",
+      "bytes": 2897,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/native_sources/raqml_quantum_native(1).py",
+      "source": "original/native_sources/raqml_quantum_native(1).py",
+      "sha256": "833ad1b12fdfc226fe04fac135fae8aef26065434afe91bc5dcd221a404326cb",
+      "original_sha256": "833ad1b12fdfc226fe04fac135fae8aef26065434afe91bc5dcd221a404326cb",
+      "bytes": 6538,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/aggregate_records/reported_terminal_fields.json",
+      "source": "original/aggregate_records/reported_terminal_fields.json",
+      "sha256": "a958966f7feb339564a66f39eddbb8902c63a4e10eaa627195aaf975c1e78cd5",
+      "original_sha256": "de5a1ebb6b6d1b7ab5f9bf519d8a7740c72b26251df9e015e3fe24319aa4fc5c",
+      "bytes": 2350,
+      "note": "Redacted only IBM job identifiers; numeric results unchanged. Original remains in W14."
+    },
+    {
+      "path": "evidence/original/aggregate_records/summary(20261216-034809).json",
+      "source": "original/aggregate_records/summary(20261216-034809).json",
+      "sha256": "c4e9805dbbf07270371c0cba42bf982c55b503b32540da943e1a231066a45e5f",
+      "original_sha256": "c4e9805dbbf07270371c0cba42bf982c55b503b32540da943e1a231066a45e5f",
+      "bytes": 466,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/aggregate_records/summary(20261216-035250).json",
+      "source": "original/aggregate_records/summary(20261216-035250).json",
+      "sha256": "ce00ff548a7df46870fd5192d45ad8c3c069cf6d9469c6892e580e2a3341c27b",
+      "original_sha256": "ce00ff548a7df46870fd5192d45ad8c3c069cf6d9469c6892e580e2a3341c27b",
+      "bytes": 773,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/aggregate_records/summary(20261216-042730).json",
+      "source": "original/aggregate_records/summary(20261216-042730).json",
+      "sha256": "6e5a862d435326030cd92cb3782378a7d6bbc1c9a4d52f7dbb3f3f1dcf648c18",
+      "original_sha256": "6e5a862d435326030cd92cb3782378a7d6bbc1c9a4d52f7dbb3f3f1dcf648c18",
+      "bytes": 469,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/aggregate_records/summary(20261216-055456).json",
+      "source": "original/aggregate_records/summary(20261216-055456).json",
+      "sha256": "288af21f1de25f43a3164367edd1a381e96ac414e4ca1ecc4d839c43a48a92c8",
+      "original_sha256": "288af21f1de25f43a3164367edd1a381e96ac414e4ca1ecc4d839c43a48a92c8",
+      "bytes": 292,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/aggregate_records/summary(20261216-080457).json",
+      "source": "original/aggregate_records/summary(20261216-080457).json",
+      "sha256": "799f888360d859802e7a55491e5b064f250226ba9cafe3e3ab42e257a35f211c",
+      "original_sha256": "799f888360d859802e7a55491e5b064f250226ba9cafe3e3ab42e257a35f211c",
+      "bytes": 1030,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/aggregate_records/summary(20261219-133603).json",
+      "source": "original/aggregate_records/summary(20261219-133603).json",
+      "sha256": "5c248bcc2d896ad3183d2f933b64ac3df36eb6af77f641762693a5a796b6094f",
+      "original_sha256": "5c248bcc2d896ad3183d2f933b64ac3df36eb6af77f641762693a5a796b6094f",
+      "bytes": 1084,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/hardware_preparation/circuits.qpy",
+      "source": "original/hardware_preparation/circuits.qpy",
+      "sha256": "c0e7746888a3ba2cc0d2061923b28f9e2fd6088792ac544ae0fa885148f2a1a2",
+      "original_sha256": "c0e7746888a3ba2cc0d2061923b28f9e2fd6088792ac544ae0fa885148f2a1a2",
+      "bytes": 435611,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/hardware_preparation/raqml_rq05_h1(1).py",
+      "source": "original/hardware_preparation/raqml_rq05_h1(1).py",
+      "sha256": "d80d06e3d6a9a7510d5c3daf623ffae3a9154f301de7f5eb3c088e9faa48008a",
+      "original_sha256": "d80d06e3d6a9a7510d5c3daf623ffae3a9154f301de7f5eb3c088e9faa48008a",
+      "bytes": 4270,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/hardware_preparation/raqml_rq05_h2(1).py",
+      "source": "original/hardware_preparation/raqml_rq05_h2(1).py",
+      "sha256": "293e98ecac67836a5bdc153ef6fde14b6db1627e49deaa5c4900643e77d4f1e8",
+      "original_sha256": "1af0b24aa0dee54b0ecc1cc7c16c5afe9b8ccd4bb5f5c8c8c6ee440d15e246a1",
+      "bytes": 4811,
+      "note": "Historical acquisition code; replaced one job identifier with a placeholder. Do not execute; original remains in W14."
+    },
+    {
+      "path": "evidence/original/hardware_preparation/raqml_rq05_prepare(1).py",
+      "source": "original/hardware_preparation/raqml_rq05_prepare(1).py",
+      "sha256": "6f53b624575ef9aba7bb26dd136f5439e2211883931f78778bac31ca743d6666",
+      "original_sha256": "6f53b624575ef9aba7bb26dd136f5439e2211883931f78778bac31ca743d6666",
+      "bytes": 4394,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/W12_H2_by_instance.csv",
+      "source": "W12_hardware_evidence/W12_H2_by_instance.csv",
+      "sha256": "b2375079ee4bd18533a82deb4d49465672add6076f69695cb2e56e094e18bf8e",
+      "original_sha256": "b2375079ee4bd18533a82deb4d49465672add6076f69695cb2e56e094e18bf8e",
+      "bytes": 3205,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/W12_H2_intervals.csv",
+      "source": "W12_hardware_evidence/W12_H2_intervals.csv",
+      "sha256": "0492e249f51e0a79dfa80704f3546191cd6915f5aea2228f62a1158042204f5c",
+      "original_sha256": "0492e249f51e0a79dfa80704f3546191cd6915f5aea2228f62a1158042204f5c",
+      "bytes": 7541,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/W12_H2_joint_certificates.csv",
+      "source": "W12_hardware_evidence/W12_H2_joint_certificates.csv",
+      "sha256": "3a54724158b491180205e5124a7ee4c314ab814a4a20389e1a5e68547bbd4cf0",
+      "original_sha256": "3a54724158b491180205e5124a7ee4c314ab814a4a20389e1a5e68547bbd4cf0",
+      "bytes": 1312772,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/W12_H2_summary.csv",
+      "source": "W12_hardware_evidence/W12_H2_summary.csv",
+      "sha256": "00056654ec6aa57489114a385c8e2af75962c0536f12f1e2569adc2d9555908b",
+      "original_sha256": "00056654ec6aa57489114a385c8e2af75962c0536f12f1e2569adc2d9555908b",
+      "bytes": 2414,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/W12_H2_validation.json",
+      "source": "W12_hardware_evidence/W12_H2_validation.json",
+      "sha256": "0a584c1109309daf52afbbb75a684ffc31b00d4c18e2becd4f4463fd71daa89d",
+      "original_sha256": "0a584c1109309daf52afbbb75a684ffc31b00d4c18e2becd4f4463fd71daa89d",
+      "bytes": 1591,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/archive/counts(1).json",
+      "source": "W12_hardware_evidence/archive/counts(1).json",
+      "sha256": "ab24bfb99a49ca961a017f49e936de8db8ca357026941cb76b5e9881b17b6bd3",
+      "original_sha256": "ab24bfb99a49ca961a017f49e936de8db8ca357026941cb76b5e9881b17b6bd3",
+      "bytes": 31473,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/archive/counts.json",
+      "source": "W12_hardware_evidence/archive/counts.json",
+      "sha256": "6624c89a5a10330f469df59c82f0aa2ce75f7880defe93a0646bc2d62efc7476",
+      "original_sha256": "6624c89a5a10330f469df59c82f0aa2ce75f7880defe93a0646bc2d62efc7476",
+      "bytes": 31488,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/archive/raqml_finite_shot.csv",
+      "source": "W12_hardware_evidence/archive/raqml_finite_shot.csv",
+      "sha256": "0b6227e1dcc3c1ca31be6dfea3fa5b64ea201c7f19d5399397cf79cbc98c6d06",
+      "original_sha256": "0b6227e1dcc3c1ca31be6dfea3fa5b64ea201c7f19d5399397cf79cbc98c6d06",
+      "bytes": 244139,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/archive/raqml_hardware_replay.csv",
+      "source": "W12_hardware_evidence/archive/raqml_hardware_replay.csv",
+      "sha256": "b4f293479b7e10529fb13e12d927e2c2fa487a30ef1ebb3b3a7d5c311b53637b",
+      "original_sha256": "b4f293479b7e10529fb13e12d927e2c2fa487a30ef1ebb3b3a7d5c311b53637b",
+      "bytes": 494365,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/raqml_w12_joint_certificates.py",
+      "source": "W12_hardware_evidence/raqml_w12_joint_certificates.py",
+      "sha256": "1abeffcb0e890f120963d71406ebd2b50b14abe94f052127ff6a5e31ad560821",
+      "original_sha256": "1abeffcb0e890f120963d71406ebd2b50b14abe94f052127ff6a5e31ad560821",
+      "bytes": 9796,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/sources/manifest(1).json",
+      "source": "W12_hardware_evidence/sources/manifest(1).json",
+      "sha256": "855ce390b90de70cf590cd476d02ae9b53ad196354a50525f2e2946132ae9cba",
+      "original_sha256": "855ce390b90de70cf590cd476d02ae9b53ad196354a50525f2e2946132ae9cba",
+      "bytes": 23611,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/sources/policies.json",
+      "source": "W12_hardware_evidence/sources/policies.json",
+      "sha256": "c8771b27831b1fe6b6278c61f52a5678e3f8e532a0ffd8749e41c711cce3a842",
+      "original_sha256": "c8771b27831b1fe6b6278c61f52a5678e3f8e532a0ffd8749e41c711cce3a842",
+      "bytes": 165628,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/sources/raqml_finite_shot.py",
+      "source": "W12_hardware_evidence/sources/raqml_finite_shot.py",
+      "sha256": "2c61724f71bfdd5a7dd9bb7a60558c1309c8466073d022bac6c0c90e4cfe0d98",
+      "original_sha256": "2c61724f71bfdd5a7dd9bb7a60558c1309c8466073d022bac6c0c90e4cfe0d98",
+      "bytes": 2035,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/W12_hardware_evidence/sources/raqml_hardware_replay(1).py",
+      "source": "W12_hardware_evidence/sources/raqml_hardware_replay(1).py",
+      "sha256": "0ff43f3893511469093892a8db6f3840021f75fc828a9c1e93f970b4127dc4f8",
+      "original_sha256": "0ff43f3893511469093892a8db6f3840021f75fc828a9c1e93f970b4127dc4f8",
+      "bytes": 3060,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/secondary_analysis/RAQML_W07_Plot_Data.csv",
+      "source": "secondary_analysis/RAQML_W07_Plot_Data.csv",
+      "sha256": "e10da77c7cb0155108c83c65779d2860140b0fd41f264d7a6d60d9e60740aa99",
+      "original_sha256": "e10da77c7cb0155108c83c65779d2860140b0fd41f264d7a6d60d9e60740aa99",
+      "bytes": 2041,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/secondary_analysis/make_w07_figures.py",
+      "source": "secondary_analysis/make_w07_figures.py",
+      "sha256": "e5c6bdbcde6274ac0231eeeab2809d3193ab1b13c29b1e1309b9c8a5f21ce277",
+      "original_sha256": "e5c6bdbcde6274ac0231eeeab2809d3193ab1b13c29b1e1309b9c8a5f21ce277",
+      "bytes": 6123,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/baseline_metrics.csv",
+      "source": "original/tabular/baseline_metrics.csv",
+      "sha256": "cf4e1a645f38d48d939b0d8f42751cb6a6645ae949a04aa83ec5a5b985f127a5",
+      "original_sha256": "cf4e1a645f38d48d939b0d8f42751cb6a6645ae949a04aa83ec5a5b985f127a5",
+      "bytes": 108804,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/metrics.csv",
+      "source": "original/tabular/metrics.csv",
+      "sha256": "f8181f4e5550c2c3791d0ce869e3d41f0d6e81b60eab31b7a775623cb94d64a7",
+      "original_sha256": "f8181f4e5550c2c3791d0ce869e3d41f0d6e81b60eab31b7a775623cb94d64a7",
+      "bytes": 22923,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/raqml_sequential_replay.py",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!raqml_sequential_replay.py",
+      "sha256": "c23b941f33bfab85d41a9bbe7797636ec07c8ee18120d74e072fbcc030e1fca3",
+      "original_sha256": "c23b941f33bfab85d41a9bbe7797636ec07c8ee18120d74e072fbcc030e1fca3",
+      "bytes": 12547,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/by_dataset.csv",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/by_dataset.csv",
+      "sha256": "8317f22f433480da25a3938d21339a021c24dc5bd24893c9b9299f0846d692ec",
+      "original_sha256": "8317f22f433480da25a3938d21339a021c24dc5bd24893c9b9299f0846d692ec",
+      "bytes": 21121,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/metrics.csv",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/metrics.csv",
+      "sha256": "4051371ed4f1f27f823888277b46075dca7de70ae7509b86b9a7bf31dd9984f8",
+      "original_sha256": "4051371ed4f1f27f823888277b46075dca7de70ae7509b86b9a7bf31dd9984f8",
+      "bytes": 448643,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/selected_policies.csv",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/selected_policies.csv",
+      "sha256": "ede55d9d508fa4394a91e5e3bcba0aa75fdf044ac611cca1705cb4037308fae2",
+      "original_sha256": "ede55d9d508fa4394a91e5e3bcba0aa75fdf044ac611cca1705cb4037308fae2",
+      "bytes": 133649,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/audit.json",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/audit.json",
+      "sha256": "7dab8c47b0e12efc791c92aa66691a5a48badc7cab8d7708a2afcfe624e9709a",
+      "original_sha256": "7dab8c47b0e12efc791c92aa66691a5a48badc7cab8d7708a2afcfe624e9709a",
+      "bytes": 176,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/aggregate.csv",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/aggregate.csv",
+      "sha256": "1957e638c89b9561f934d7e1273862b56e3bcc4b0ceafb93c925e05739dbf9fe",
+      "original_sha256": "1957e638c89b9561f934d7e1273862b56e3bcc4b0ceafb93c925e05739dbf9fe",
+      "bytes": 4285,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/paired_worst.csv",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/paired_worst.csv",
+      "sha256": "21e8abe625a8bf52333d6df73ed2fda4c8e2e6c190378e7135e97b9cf7b82671",
+      "original_sha256": "21e8abe625a8bf52333d6df73ed2fda4c8e2e6c190378e7135e97b9cf7b82671",
+      "bytes": 653,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C4/results/summary.json",
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/summary.json",
+      "sha256": "82c90b46200114c0a54e532278d8d723cd41c751233d0d52bf63f7be6cdf6d98",
+      "original_sha256": "82c90b46200114c0a54e532278d8d723cd41c751233d0d52bf63f7be6cdf6d98",
+      "bytes": 772,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/raqml_joint_shift_replay.py",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!raqml_joint_shift_replay.py",
+      "sha256": "704b82d2d538a2c52f8a3033a33ce4c3ccca9dc154bfee65d0b0b30d76294284",
+      "original_sha256": "704b82d2d538a2c52f8a3033a33ce4c3ccca9dc154bfee65d0b0b30d76294284",
+      "bytes": 10197,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/raqml_sequential_replay.py",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!raqml_sequential_replay.py",
+      "sha256": "c23b941f33bfab85d41a9bbe7797636ec07c8ee18120d74e072fbcc030e1fca3",
+      "original_sha256": "c23b941f33bfab85d41a9bbe7797636ec07c8ee18120d74e072fbcc030e1fca3",
+      "bytes": 12547,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/noise_shift_interactions.csv",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/noise_shift_interactions.csv",
+      "sha256": "26839a673f7883131fc16939c60f5beedbdf6ee8963bb2baf2643f0315abd84c",
+      "original_sha256": "26839a673f7883131fc16939c60f5beedbdf6ee8963bb2baf2643f0315abd84c",
+      "bytes": 2991,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/aggregate_by_shift.csv",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/aggregate_by_shift.csv",
+      "sha256": "355a7f02d6d589911cbc3597593212f2a7234ac4a9f5e22d84700341d94005dc",
+      "original_sha256": "355a7f02d6d589911cbc3597593212f2a7234ac4a9f5e22d84700341d94005dc",
+      "bytes": 61260,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/paired_joint_worst.csv",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/paired_joint_worst.csv",
+      "sha256": "3a3fb99c2544e759f32550fe5d8b00e8a696fd0f36530d5449045913a8572c72",
+      "original_sha256": "3a3fb99c2544e759f32550fe5d8b00e8a696fd0f36530d5449045913a8572c72",
+      "bytes": 798,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/interaction_details.csv.gz",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/interaction_details.csv.gz",
+      "sha256": "bb6d10756886b518343b89b7a319b24e2c4a9a4ae1859e5341f2687d7afc06a2",
+      "original_sha256": "bb6d10756886b518343b89b7a319b24e2c4a9a4ae1859e5341f2687d7afc06a2",
+      "bytes": 152664,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/group_joint_worst.csv",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/group_joint_worst.csv",
+      "sha256": "ac5fbe8bc3e88882e8354a06fbc11763c4c710a66a12feede2dd879d5f3b622e",
+      "original_sha256": "ac5fbe8bc3e88882e8354a06fbc11763c4c710a66a12feede2dd879d5f3b622e",
+      "bytes": 96397,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/summary.json",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/summary.json",
+      "sha256": "ce41e45fc3d1fed9c93fdbdc6ed7187f84671a7901ff42d49b64266ec1e89aed",
+      "original_sha256": "ce41e45fc3d1fed9c93fdbdc6ed7187f84671a7901ff42d49b64266ec1e89aed",
+      "bytes": 1274,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/aggregate_joint_worst.csv",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/aggregate_joint_worst.csv",
+      "sha256": "d567b6c26c237ecc2c4c5e4f97f76b665fabccd458274c2be3f8abc6895acc16",
+      "original_sha256": "d567b6c26c237ecc2c4c5e4f97f76b665fabccd458274c2be3f8abc6895acc16",
+      "bytes": 3571,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/shift_metrics.csv.gz",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/shift_metrics.csv.gz",
+      "sha256": "2b8a0a4a3b3487d0085a010340e592a550e2ebe5bbc5054e6abfb1f2ea53a56b",
+      "original_sha256": "2b8a0a4a3b3487d0085a010340e592a550e2ebe5bbc5054e6abfb1f2ea53a56b",
+      "bytes": 542716,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "evidence/original/tabular/C5/results/group_shift_metrics.csv",
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/group_shift_metrics.csv",
+      "sha256": "2266542775a03585626a223e6093e6a9764e0a5b2b8fb41ea1b033c9615c2e4d",
+      "original_sha256": "2266542775a03585626a223e6093e6a9764e0a5b2b8fb41ea1b033c9615c2e4d",
+      "bytes": 1600586,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "provenance/W14_MANIFEST_SHA256.json",
+      "source": "MANIFEST_SHA256.json",
+      "sha256": "81a0c7bd1403663b1b0ea8a199410942b87e46cf5865a87f304b8b9998483cbe",
+      "original_sha256": "81a0c7bd1403663b1b0ea8a199410942b87e46cf5865a87f304b8b9998483cbe",
+      "bytes": 7904,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "provenance/W14_REPORTED_SHA256.json",
+      "source": "REPORTED_SHA256.json",
+      "sha256": "c1ff5cfe03da8c31b000363d158c7c777ff8f122f7e11f2c3951b961dd3f6100",
+      "original_sha256": "c1ff5cfe03da8c31b000363d158c7c777ff8f122f7e11f2c3951b961dd3f6100",
+      "bytes": 1764,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "provenance/W14_SOURCE_IMPORTS.json",
+      "source": "SOURCE_IMPORTS.json",
+      "sha256": "106da2d4a0d43f070d06ad5d336cc60d8cc7f9504b906ef69441c02683bf3cec",
+      "original_sha256": "106da2d4a0d43f070d06ad5d336cc60d8cc7f9504b906ef69441c02683bf3cec",
+      "bytes": 2750,
+      "note": "Byte-identical retained artifact"
+    },
+    {
+      "path": "provenance/W14_ARCHIVE_SCOPE.md",
+      "source": "README.md",
+      "sha256": "af4c5c5af024b8f102270e153649b26d8e62d24e851ada03af16ee7d5736f1d5",
+      "original_sha256": "af4c5c5af024b8f102270e153649b26d8e62d24e851ada03af16ee7d5736f1d5",
+      "bytes": 4346,
+      "note": "Byte-identical retained artifact"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "W12_hardware_evidence/RAQML_W12_References.bib",
+      "reason": "Internal manuscript development note or associated bibliography; not experiment evidence."
+    },
+    {
+      "source": "W12_hardware_evidence/RAQML_W12_Scientific_Strengthening.md",
+      "reason": "Internal manuscript development note or associated bibliography; not experiment evidence."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!README.md",
+      "reason": "Historical archive README references withheld case-level contents; public scope documented separately."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/decisions.csv.gz",
+      "reason": "Case-level labels, identifiers, or probabilities; precise original data provenance/redistribution review pending."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip!results/calibration_split.csv",
+      "reason": "Case-level labels, identifiers, or probabilities; precise original data provenance/redistribution review pending."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C4_sequential_replay.zip",
+      "reason": "Full nested archive held privately; released eligible members byte-identically as listed."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!README.md",
+      "reason": "Historical archive README references withheld case-level contents; public scope documented separately."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip!results/shift_weights.csv.gz",
+      "reason": "Case-level labels, identifiers, or probabilities; precise original data provenance/redistribution review pending."
+    },
+    {
+      "source": "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip",
+      "reason": "Full nested archive held privately; released eligible members byte-identically as listed."
+    },
+    {
+      "source": "audit_history/RAQML_W07_Results_Audit.md",
+      "reason": "Internal analysis/revision notes; no scientific result changed."
+    },
+    {
+      "source": "audit_history/RAQML_W11_Critical_Scientific_Review.md",
+      "reason": "Internal analysis/revision notes; no scientific result changed."
+    },
+    {
+      "source": "audit_history/RAQML_W13_Revision_Record.md",
+      "reason": "Internal analysis/revision notes; no scientific result changed."
+    },
+    {
+      "source": "verify_archive.py",
+      "reason": "Original verifier requires the exact entire W14 tree. New offline verification is specific to public projection. W14 archive remains unchanged."
+    }
+  ]
+}

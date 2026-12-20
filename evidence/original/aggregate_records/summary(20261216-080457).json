@@ -1,0 +1,46 @@
+{
+  "2": {
+    "evaluations": 9,
+    "feasible": 4,
+    "violations": 0,
+    "certified": 0,
+    "max_columns": 5,
+    "nodes": 588,
+    "cg_seconds": 0.045553386999984014,
+    "full_estimated_seconds": 0.07793292600001678,
+    "original_seconds": 0.041327677999930756
+  },
+  "4": {
+    "evaluations": 9,
+    "feasible": 4,
+    "violations": 0,
+    "certified": 0,
+    "max_columns": 6,
+    "nodes": 4620,
+    "cg_seconds": 0.12595333799995956,
+    "full_estimated_seconds": 0.15342646599995646,
+    "original_seconds": 0
+  },
+  "6": {
+    "evaluations": 9,
+    "feasible": 4,
+    "violations": 0,
+    "certified": 0,
+    "max_columns": 9,
+    "nodes": 30492,
+    "cg_seconds": 0.7454608380000138,
+    "full_estimated_seconds": 0.7783023869999681,
+    "original_seconds": 0
+  },
+  "8": {
+    "evaluations": 9,
+    "feasible": 4,
+    "violations": 0,
+    "certified": 0,
+    "max_columns": 8,
+    "nodes": 87087,
+    "cg_seconds": 2.1205086210000843,
+    "full_estimated_seconds": 2.158089980000085,
+    "original_seconds": 0
+  }
+}

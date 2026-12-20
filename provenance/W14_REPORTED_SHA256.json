@@ -1,0 +1,17 @@
+{
+  "original/native_sources/raqml_m05(1).py": "206033a11e89d033f44f25de3c7c85d9a9b6a3b99a2acda70dc85044729fce8c",
+  "original/native_sources/raqml_quantum_native(1).py": "833ad1b12fdfc226fe04fac135fae8aef26065434afe91bc5dcd221a404326cb",
+  "original/native_sources/raqml_c7.py": "f092ad545dd13faba0f397f89e740037de58f82240c5149943684a26e02ee06c",
+  "original/native_sources/raqml_c8.py": "9f9043d746a460e8a2fc6b5c74488b2f89c20eb1a843b4a1cb024eba04d5ac7d",
+  "original/hardware_preparation/circuits.qpy": "c0e7746888a3ba2cc0d2061923b28f9e2fd6088792ac544ae0fa885148f2a1a2",
+  "W12_hardware_evidence/sources/manifest(1).json": "855ce390b90de70cf590cd476d02ae9b53ad196354a50525f2e2946132ae9cba",
+  "W12_hardware_evidence/sources/policies.json": "c8771b27831b1fe6b6278c61f52a5678e3f8e532a0ffd8749e41c711cce3a842",
+  "W12_hardware_evidence/archive/counts(1).json": "ab24bfb99a49ca961a017f49e936de8db8ca357026941cb76b5e9881b17b6bd3",
+  "W12_hardware_evidence/archive/counts.json": "6624c89a5a10330f469df59c82f0aa2ce75f7880defe93a0646bc2d62efc7476",
+  "W12_hardware_evidence/archive/raqml_hardware_replay.csv": "b4f293479b7e10529fb13e12d927e2c2fa487a30ef1ebb3b3a7d5c311b53637b",
+  "W12_hardware_evidence/archive/raqml_finite_shot.csv": "0b6227e1dcc3c1ca31be6dfea3fa5b64ea201c7f19d5399397cf79cbc98c6d06",
+  "original/tabular/baseline_metrics.csv": "cf4e1a645f38d48d939b0d8f42751cb6a6645ae949a04aa83ec5a5b985f127a5",
+  "original/tabular/metrics.csv": "f8181f4e5550c2c3791d0ce869e3d41f0d6e81b60eab31b7a775623cb94d64a7",
+  "original/tabular/RAQML_RQ04_C4_sequential_replay.zip": "67bab35b0bda4a274674c2c9f6c2d8b7f3f4b38def3c7355dd6096a6db6bc9a5",
+  "original/tabular/RAQML_RQ04_C5_joint_shift_replay.zip": "a11ac04b59298e0303e37264e87d7315743e58d885e8bb90c62caf4ff05a478c"
+}

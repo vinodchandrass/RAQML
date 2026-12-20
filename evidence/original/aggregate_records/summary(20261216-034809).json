@@ -1,0 +1,21 @@
+{
+  "cases": 60,
+  "violations": 0,
+  "certified_stops": 25,
+  "robust_better_than_nominal": 13,
+  "robust_better_than_one_step": 6,
+  "robust_better_than_fixed": 60,
+  "counterexample": {
+    "optimal": 0.52,
+    "stop": 0.8,
+    "nominal": 0.9,
+    "one_step": 0.52,
+    "fixed": 0.54,
+    "certified": false,
+    "valid": true,
+    "trees": 2703,
+    "robust_stop_gap": 0.30000000000000004,
+    "max_bound_slack": 0.0
+  },
+  "elapsed_seconds": 17.91991797599985
+}

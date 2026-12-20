@@ -1,0 +1,1538 @@
+[
+  {
+    "name": "i0_reference_y0_b0",
+    "instance": 0,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.590199273696142,
+    "counts": {
+      "0": 600,
+      "1": 424
+    },
+    "p0": 0.5859375
+  },
+  {
+    "name": "i0_reference_y0_b1",
+    "instance": 0,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.6945781355342225,
+    "counts": {
+      "0": 711,
+      "1": 313
+    },
+    "p0": 0.6943359375
+  },
+  {
+    "name": "i0_reference_y0_b2",
+    "instance": 0,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.19238263996205585,
+    "counts": {
+      "1": 803,
+      "0": 221
+    },
+    "p0": 0.2158203125
+  },
+  {
+    "name": "i0_reference_y1_b0",
+    "instance": 0,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.1992244969519213,
+    "counts": {
+      "0": 210,
+      "1": 814
+    },
+    "p0": 0.205078125
+  },
+  {
+    "name": "i0_reference_y1_b1",
+    "instance": 0,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.6978539071751224,
+    "counts": {
+      "1": 310,
+      "0": 714
+    },
+    "p0": 0.697265625
+  },
+  {
+    "name": "i0_reference_y1_b2",
+    "instance": 0,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.3950575005933571,
+    "counts": {
+      "1": 629,
+      "0": 395
+    },
+    "p0": 0.3857421875
+  },
+  {
+    "name": "i0_held_dep_y0_b0",
+    "instance": 0,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5781727038699898,
+    "counts": {
+      "1": 450,
+      "0": 574
+    },
+    "p0": 0.560546875
+  },
+  {
+    "name": "i0_held_dep_y0_b1",
+    "instance": 0,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.6686343841296596,
+    "counts": {
+      "0": 668,
+      "1": 356
+    },
+    "p0": 0.65234375
+  },
+  {
+    "name": "i0_held_dep_y0_b2",
+    "instance": 0,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.23339828796711504,
+    "counts": {
+      "1": 791,
+      "0": 233
+    },
+    "p0": 0.2275390625
+  },
+  {
+    "name": "i0_held_dep_y1_b0",
+    "instance": 0,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.23932789735833176,
+    "counts": {
+      "0": 257,
+      "1": 767
+    },
+    "p0": 0.2509765625
+  },
+  {
+    "name": "i0_held_dep_y1_b1",
+    "instance": 0,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.6714733862184394,
+    "counts": {
+      "0": 682,
+      "1": 342
+    },
+    "p0": 0.666015625
+  },
+  {
+    "name": "i0_held_dep_y1_b2",
+    "instance": 0,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.4090498338475761,
+    "counts": {
+      "1": 595,
+      "0": 429
+    },
+    "p0": 0.4189453125
+  },
+  {
+    "name": "i0_held_amp_y0_b0",
+    "instance": 0,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5804778837860702,
+    "counts": {
+      "1": 436,
+      "0": 588
+    },
+    "p0": 0.57421875
+  },
+  {
+    "name": "i0_held_amp_y0_b1",
+    "instance": 0,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.6736071249485367,
+    "counts": {
+      "0": 691,
+      "1": 333
+    },
+    "p0": 0.6748046875
+  },
+  {
+    "name": "i0_held_amp_y0_b2",
+    "instance": 0,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.42397057901270546,
+    "counts": {
+      "1": 574,
+      "0": 450
+    },
+    "p0": 0.439453125
+  },
+  {
+    "name": "i0_held_amp_y1_b0",
+    "instance": 0,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.23164112095244715,
+    "counts": {
+      "1": 774,
+      "0": 250
+    },
+    "p0": 0.244140625
+  },
+  {
+    "name": "i0_held_amp_y1_b1",
+    "instance": 0,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.6765298443743508,
+    "counts": {
+      "1": 332,
+      "0": 692
+    },
+    "p0": 0.67578125
+  },
+  {
+    "name": "i0_held_amp_y1_b2",
+    "instance": 0,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.5697613620934882,
+    "counts": {
+      "0": 614,
+      "1": 410
+    },
+    "p0": 0.599609375
+  },
+  {
+    "name": "i0_held_phase_y0_b0",
+    "instance": 0,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5328701796758304,
+    "counts": {
+      "1": 508,
+      "0": 516
+    },
+    "p0": 0.50390625
+  },
+  {
+    "name": "i0_held_phase_y0_b1",
+    "instance": 0,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.5709076471895309,
+    "counts": {
+      "1": 473,
+      "0": 551
+    },
+    "p0": 0.5380859375
+  },
+  {
+    "name": "i0_held_phase_y0_b2",
+    "instance": 0,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.2445701215580085,
+    "counts": {
+      "1": 768,
+      "0": 256
+    },
+    "p0": 0.25
+  },
+  {
+    "name": "i0_held_phase_y1_b0",
+    "instance": 0,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.3903921902898706,
+    "counts": {
+      "0": 395,
+      "1": 629
+    },
+    "p0": 0.3857421875
+  },
+  {
+    "name": "i0_held_phase_y1_b1",
+    "instance": 0,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.5721013951877254,
+    "counts": {
+      "0": 606,
+      "1": 418
+    },
+    "p0": 0.591796875
+  },
+  {
+    "name": "i0_held_phase_y1_b2",
+    "instance": 0,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.4688636339899818,
+    "counts": {
+      "0": 523,
+      "1": 501
+    },
+    "p0": 0.5107421875
+  },
+  {
+    "name": "i3_reference_y0_b0",
+    "instance": 3,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.31177785285346643,
+    "counts": {
+      "0": 328,
+      "1": 696
+    },
+    "p0": 0.3203125
+  },
+  {
+    "name": "i3_reference_y0_b1",
+    "instance": 3,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.25669391388092355,
+    "counts": {
+      "1": 723,
+      "0": 301
+    },
+    "p0": 0.2939453125
+  },
+  {
+    "name": "i3_reference_y0_b2",
+    "instance": 3,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.7144751076021765,
+    "counts": {
+      "0": 709,
+      "1": 315
+    },
+    "p0": 0.6923828125
+  },
+  {
+    "name": "i3_reference_y1_b0",
+    "instance": 3,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.27080047363010634,
+    "counts": {
+      "1": 752,
+      "0": 272
+    },
+    "p0": 0.265625
+  },
+  {
+    "name": "i3_reference_y1_b1",
+    "instance": 3,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.38477270245898887,
+    "counts": {
+      "0": 415,
+      "1": 609
+    },
+    "p0": 0.4052734375
+  },
+  {
+    "name": "i3_reference_y1_b2",
+    "instance": 3,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.22647624049598225,
+    "counts": {
+      "0": 249,
+      "1": 775
+    },
+    "p0": 0.2431640625
+  },
+  {
+    "name": "i3_held_dep_y0_b0",
+    "instance": 3,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.3368741391396709,
+    "counts": {
+      "1": 653,
+      "0": 371
+    },
+    "p0": 0.3623046875
+  },
+  {
+    "name": "i3_held_dep_y0_b1",
+    "instance": 3,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.28913472536346707,
+    "counts": {
+      "0": 317,
+      "1": 707
+    },
+    "p0": 0.3095703125
+  },
+  {
+    "name": "i3_held_dep_y0_b2",
+    "instance": 3,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.685878426588553,
+    "counts": {
+      "0": 721,
+      "1": 303
+    },
+    "p0": 0.7041015625
+  },
+  {
+    "name": "i3_held_dep_y1_b0",
+    "instance": 3,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.3013604104794255,
+    "counts": {
+      "1": 739,
+      "0": 285
+    },
+    "p0": 0.2783203125
+  },
+  {
+    "name": "i3_held_dep_y1_b1",
+    "instance": 3,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.4001363421311237,
+    "counts": {
+      "0": 449,
+      "1": 575
+    },
+    "p0": 0.4384765625
+  },
+  {
+    "name": "i3_held_dep_y1_b2",
+    "instance": 3,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.2629460750965179,
+    "counts": {
+      "1": 739,
+      "0": 285
+    },
+    "p0": 0.2783203125
+  },
+  {
+    "name": "i3_held_amp_y0_b0",
+    "instance": 3,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.3320638352914893,
+    "counts": {
+      "0": 388,
+      "1": 636
+    },
+    "p0": 0.37890625
+  },
+  {
+    "name": "i3_held_amp_y0_b1",
+    "instance": 3,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.2829166674989298,
+    "counts": {
+      "1": 722,
+      "0": 302
+    },
+    "p0": 0.294921875
+  },
+  {
+    "name": "i3_held_amp_y0_b2",
+    "instance": 3,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.7995290940684989,
+    "counts": {
+      "0": 798,
+      "1": 226
+    },
+    "p0": 0.779296875
+  },
+  {
+    "name": "i3_held_amp_y1_b0",
+    "instance": 3,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.2955028672497217,
+    "counts": {
+      "1": 720,
+      "0": 304
+    },
+    "p0": 0.296875
+  },
+  {
+    "name": "i3_held_amp_y1_b1",
+    "instance": 3,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.39719153291934917,
+    "counts": {
+      "1": 627,
+      "0": 397
+    },
+    "p0": 0.3876953125
+  },
+  {
+    "name": "i3_held_amp_y1_b2",
+    "instance": 3,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.4484952423301099,
+    "counts": {
+      "0": 482,
+      "1": 542
+    },
+    "p0": 0.470703125
+  },
+  {
+    "name": "i3_held_phase_y0_b0",
+    "instance": 3,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.43140858521190323,
+    "counts": {
+      "1": 590,
+      "0": 434
+    },
+    "p0": 0.423828125
+  },
+  {
+    "name": "i3_held_phase_y0_b1",
+    "instance": 3,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.41133504252042363,
+    "counts": {
+      "0": 446,
+      "1": 578
+    },
+    "p0": 0.435546875
+  },
+  {
+    "name": "i3_held_phase_y0_b2",
+    "instance": 3,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.8223524524130754,
+    "counts": {
+      "0": 834,
+      "1": 190
+    },
+    "p0": 0.814453125
+  },
+  {
+    "name": "i3_held_phase_y1_b0",
+    "instance": 3,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.41647571754543006,
+    "counts": {
+      "0": 465,
+      "1": 559
+    },
+    "p0": 0.4541015625
+  },
+  {
+    "name": "i3_held_phase_y1_b1",
+    "instance": 3,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.4580091743699328,
+    "counts": {
+      "1": 567,
+      "0": 457
+    },
+    "p0": 0.4462890625
+  },
+  {
+    "name": "i3_held_phase_y1_b2",
+    "instance": 3,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.2823003728155537,
+    "counts": {
+      "1": 708,
+      "0": 316
+    },
+    "p0": 0.30859375
+  },
+  {
+    "name": "i6_reference_y0_b0",
+    "instance": 6,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5650703593157891,
+    "counts": {
+      "1": 455,
+      "0": 569
+    },
+    "p0": 0.5556640625
+  },
+  {
+    "name": "i6_reference_y0_b1",
+    "instance": 6,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.13105791536592093,
+    "counts": {
+      "0": 170,
+      "1": 854
+    },
+    "p0": 0.166015625
+  },
+  {
+    "name": "i6_reference_y0_b2",
+    "instance": 6,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.4834898054410563,
+    "counts": {
+      "0": 500,
+      "1": 524
+    },
+    "p0": 0.48828125
+  },
+  {
+    "name": "i6_reference_y1_b0",
+    "instance": 6,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.7276779980711363,
+    "counts": {
+      "1": 264,
+      "0": 760
+    },
+    "p0": 0.7421875
+  },
+  {
+    "name": "i6_reference_y1_b1",
+    "instance": 6,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.6272384785971857,
+    "counts": {
+      "0": 635,
+      "1": 389
+    },
+    "p0": 0.6201171875
+  },
+  {
+    "name": "i6_reference_y1_b2",
+    "instance": 6,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.7694403435987142,
+    "counts": {
+      "0": 788,
+      "1": 236
+    },
+    "p0": 0.76953125
+  },
+  {
+    "name": "i6_held_dep_y0_b0",
+    "instance": 6,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5563943114070172,
+    "counts": {
+      "1": 488,
+      "0": 536
+    },
+    "p0": 0.5234375
+  },
+  {
+    "name": "i6_held_dep_y0_b1",
+    "instance": 6,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.1802501933171315,
+    "counts": {
+      "1": 813,
+      "0": 211
+    },
+    "p0": 0.2060546875
+  },
+  {
+    "name": "i6_held_dep_y0_b2",
+    "instance": 6,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.4856911647155821,
+    "counts": {
+      "0": 484,
+      "1": 540
+    },
+    "p0": 0.47265625
+  },
+  {
+    "name": "i6_held_dep_y1_b0",
+    "instance": 6,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.6973209316616515,
+    "counts": {
+      "0": 705,
+      "1": 319
+    },
+    "p0": 0.6884765625
+  },
+  {
+    "name": "i6_held_dep_y1_b1",
+    "instance": 6,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.610273348117561,
+    "counts": {
+      "1": 436,
+      "0": 588
+    },
+    "p0": 0.57421875
+  },
+  {
+    "name": "i6_held_dep_y1_b2",
+    "instance": 6,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.733514964452219,
+    "counts": {
+      "1": 265,
+      "0": 759
+    },
+    "p0": 0.7412109375
+  },
+  {
+    "name": "i6_held_amp_y0_b0",
+    "instance": 6,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5580572836159976,
+    "counts": {
+      "0": 539,
+      "1": 485
+    },
+    "p0": 0.5263671875
+  },
+  {
+    "name": "i6_held_amp_y0_b1",
+    "instance": 6,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.17082131602305944,
+    "counts": {
+      "1": 794,
+      "0": 230
+    },
+    "p0": 0.224609375
+  },
+  {
+    "name": "i6_held_amp_y0_b2",
+    "instance": 6,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.6333736667139331,
+    "counts": {
+      "1": 381,
+      "0": 643
+    },
+    "p0": 0.6279296875
+  },
+  {
+    "name": "i6_held_amp_y1_b0",
+    "instance": 6,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.7031395899166507,
+    "counts": {
+      "1": 325,
+      "0": 699
+    },
+    "p0": 0.6826171875
+  },
+  {
+    "name": "i6_held_amp_y1_b1",
+    "instance": 6,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.6135251213680081,
+    "counts": {
+      "0": 642,
+      "1": 382
+    },
+    "p0": 0.626953125
+  },
+  {
+    "name": "i6_held_amp_y1_b2",
+    "instance": 6,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.8390674204953417,
+    "counts": {
+      "1": 171,
+      "0": 853
+    },
+    "p0": 0.8330078125
+  },
+  {
+    "name": "i6_held_phase_y0_b0",
+    "instance": 6,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5237127674607021,
+    "counts": {
+      "0": 517,
+      "1": 507
+    },
+    "p0": 0.5048828125
+  },
+  {
+    "name": "i6_held_phase_y0_b1",
+    "instance": 6,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.36555110573560756,
+    "counts": {
+      "1": 668,
+      "0": 356
+    },
+    "p0": 0.34765625
+  },
+  {
+    "name": "i6_held_phase_y0_b2",
+    "instance": 6,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.5667287180214357,
+    "counts": {
+      "1": 435,
+      "0": 589
+    },
+    "p0": 0.5751953125
+  },
+  {
+    "name": "i6_held_phase_y1_b0",
+    "instance": 6,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.5829698111543853,
+    "counts": {
+      "0": 579,
+      "1": 445
+    },
+    "p0": 0.5654296875
+  },
+  {
+    "name": "i6_held_phase_y1_b1",
+    "instance": 6,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.5463679083188414,
+    "counts": {
+      "0": 526,
+      "1": 498
+    },
+    "p0": 0.513671875
+  },
+  {
+    "name": "i6_held_phase_y1_b2",
+    "instance": 6,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.8831806469159103,
+    "counts": {
+      "0": 902,
+      "1": 122
+    },
+    "p0": 0.880859375
+  },
+  {
+    "name": "i9_reference_y0_b0",
+    "instance": 9,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.6742753123457639,
+    "counts": {
+      "0": 688,
+      "1": 336
+    },
+    "p0": 0.671875
+  },
+  {
+    "name": "i9_reference_y0_b1",
+    "instance": 9,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.7403941965650693,
+    "counts": {
+      "0": 760,
+      "1": 264
+    },
+    "p0": 0.7421875
+  },
+  {
+    "name": "i9_reference_y0_b2",
+    "instance": 9,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.7290496578574639,
+    "counts": {
+      "1": 272,
+      "0": 752
+    },
+    "p0": 0.734375
+  },
+  {
+    "name": "i9_reference_y1_b0",
+    "instance": 9,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.39067629568033635,
+    "counts": {
+      "1": 603,
+      "0": 421
+    },
+    "p0": 0.4111328125
+  },
+  {
+    "name": "i9_reference_y1_b1",
+    "instance": 9,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.47066917746835957,
+    "counts": {
+      "0": 458,
+      "1": 566
+    },
+    "p0": 0.447265625
+  },
+  {
+    "name": "i9_reference_y1_b2",
+    "instance": 9,
+    "scenario": "reference",
+    "channel": "depolarizing",
+    "strength": 0.25,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.8575094831237966,
+    "counts": {
+      "0": 876,
+      "1": 148
+    },
+    "p0": 0.85546875
+  },
+  {
+    "name": "i9_held_dep_y0_b0",
+    "instance": 9,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.6510386040329954,
+    "counts": {
+      "0": 665,
+      "1": 359
+    },
+    "p0": 0.6494140625
+  },
+  {
+    "name": "i9_held_dep_y0_b1",
+    "instance": 9,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.70834163702306,
+    "counts": {
+      "0": 697,
+      "1": 327
+    },
+    "p0": 0.6806640625
+  },
+  {
+    "name": "i9_held_dep_y0_b2",
+    "instance": 9,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.6985097034764687,
+    "counts": {
+      "0": 718,
+      "1": 306
+    },
+    "p0": 0.701171875
+  },
+  {
+    "name": "i9_held_dep_y1_b0",
+    "instance": 9,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.40525278958962485,
+    "counts": {
+      "0": 429,
+      "1": 595
+    },
+    "p0": 0.4189453125
+  },
+  {
+    "name": "i9_held_dep_y1_b1",
+    "instance": 9,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.4745799538059116,
+    "counts": {
+      "0": 482,
+      "1": 542
+    },
+    "p0": 0.470703125
+  },
+  {
+    "name": "i9_held_dep_y1_b2",
+    "instance": 9,
+    "scenario": "held_dep",
+    "channel": "depolarizing",
+    "strength": 0.35,
+    "composition": false,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.8098415520406237,
+    "counts": {
+      "0": 839,
+      "1": 185
+    },
+    "p0": 0.8193359375
+  },
+  {
+    "name": "i9_held_amp_y0_b0",
+    "instance": 9,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.6554924752608442,
+    "counts": {
+      "0": 636,
+      "1": 388
+    },
+    "p0": 0.62109375
+  },
+  {
+    "name": "i9_held_amp_y0_b1",
+    "instance": 9,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.7144852771119026,
+    "counts": {
+      "1": 291,
+      "0": 733
+    },
+    "p0": 0.7158203125
+  },
+  {
+    "name": "i9_held_amp_y0_b2",
+    "instance": 9,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.8100130538854691,
+    "counts": {
+      "0": 811,
+      "1": 213
+    },
+    "p0": 0.7919921875
+  },
+  {
+    "name": "i9_held_amp_y1_b0",
+    "instance": 9,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.4024588557005542,
+    "counts": {
+      "0": 398,
+      "1": 626
+    },
+    "p0": 0.388671875
+  },
+  {
+    "name": "i9_held_amp_y1_b1",
+    "instance": 9,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.4738303599316879,
+    "counts": {
+      "0": 496,
+      "1": 528
+    },
+    "p0": 0.484375
+  },
+  {
+    "name": "i9_held_amp_y1_b2",
+    "instance": 9,
+    "scenario": "held_amp",
+    "channel": "amplitude",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.9024184881937176,
+    "counts": {
+      "0": 921,
+      "1": 103
+    },
+    "p0": 0.8994140625
+  },
+  {
+    "name": "i9_held_phase_y0_b0",
+    "instance": 9,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 0,
+    "ideal_p0": 0.5635089463044284,
+    "counts": {
+      "0": 570,
+      "1": 454
+    },
+    "p0": 0.556640625
+  },
+  {
+    "name": "i9_held_phase_y0_b1",
+    "instance": 9,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 1,
+    "ideal_p0": 0.5876038144247129,
+    "counts": {
+      "0": 603,
+      "1": 421
+    },
+    "p0": 0.5888671875
+  },
+  {
+    "name": "i9_held_phase_y0_b2",
+    "instance": 9,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 0,
+    "basis": 2,
+    "ideal_p0": 0.8384816213622601,
+    "counts": {
+      "0": 854,
+      "1": 170
+    },
+    "p0": 0.833984375
+  },
+  {
+    "name": "i9_held_phase_y1_b0",
+    "instance": 9,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 0,
+    "ideal_p0": 0.46016054612678775,
+    "counts": {
+      "1": 556,
+      "0": 468
+    },
+    "p0": 0.45703125
+  },
+  {
+    "name": "i9_held_phase_y1_b1",
+    "instance": 9,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 1,
+    "ideal_p0": 0.4893113395801528,
+    "counts": {
+      "1": 512,
+      "0": 512
+    },
+    "p0": 0.5
+  },
+  {
+    "name": "i9_held_phase_y1_b2",
+    "instance": 9,
+    "scenario": "held_phase",
+    "channel": "phase_flip",
+    "strength": 0.35,
+    "composition": true,
+    "label": 1,
+    "basis": 2,
+    "ideal_p0": 0.9806438279903349,
+    "counts": {
+      "0": 979,
+      "1": 45
+    },
+    "p0": 0.9560546875
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "evaluations": 180,
+  "feasible": 93,
+  "infeasible": 87,
+  "violations": 0,
+  "certified": 27,
+  "fallback": 153,
+  "mean_columns_fallback": 3.9281045751633985,
+  "max_columns": 7,
+  "max_objective_gap": 1.3877787807814457e-15,
+  "seconds": 1.0006705920001053,
+  "pricing_nodes": 15523
+}
